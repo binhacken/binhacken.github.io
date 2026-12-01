@@ -5,13 +5,16 @@ hide_title: true
 ---
 
 ## Wann?
-Am 1. November 2026 von 15:00 bis 17:00 Uhr.
+Am 6. Dezember 2026 von 14:00 bis 17:00 Uhr.
 
 ## Wo
 Im Stadtteilzentrum ZwoZwo, Koblenzer Straße 22 in Bingerbrück.
 
 ## Was?
 **TL;DR** Beim DiDay unterstützen Ehrenamtliche bei der Umsetzung von digitaler Souveränität für Alle.
+
+Ab 15:00 Uhr findet ein Workshop zum Wechsel zu europäischen Email Providern statt.
+
 Ob beim Linux installieren, der Suche nach einem datenschutzfreundlicheren Messenger oder dem Wechsel zu europäischen Mailanbietern, wir wollen in lockerer Atmosphäre dabei unterstützen.
 
 Am DiDay unterstützen wir (fast) jeden 1. Sonntag (bitte die Ankündigungen beachten) im Monat Menschen beim Umstieg von Big Tech Produkten zu freien oder zumindest unabhängigeren Alternativen. Wie in einem Repair Café helfen wir bem Einrichten von Linux, beim Nutzen von Signal oder anderen alternativen Messengern. Beim Wechsel des E-Mail, Cloudproviders oder bei der Einrichtung einer eigenen Cloud. Wir zeigen wie dezentrale Soziale Netzwerke ohne lästige Doomscroll Algorithmen und Werbung aussehen und wie man Texte verfasst, ohne ein Microsoft Abo zu haben. Wie der Browser datenschutzfreundlicher eingerichtet und gleichzeitig das Surfen angenehmer, sicherer und werbefreier gestaltet werden kann.
@@ -22,15 +25,16 @@ Den Aufruf zum DiDay findest du [hier](https://media.ccc.de/v/39c3-die-kanguru-r
 
 [https://diday.org/](https://diday.org/)
 
-<div id="next-diday" data-event-date="2026-11-01" markdown="1">
+<div id="next-diday" data-event-date="2026-12-06" markdown="1">
+
 ## Wann?
 
-### 01.11.2026 15:00 - 17:00 Uhr
+### 06.12.2026 14:00 - 17:00 Uhr
 
-Am 1. November von 15:00 bis 17:00 Uhr lädt /bin/hacken zum fünften Digital Independence Day in das Stadtteilzentrum ZwoZwo ein.
+Am 6. Dezember von 14:00 bis 17:00 Uhr lädt /bin/hacken zum sechste Digital Independence Day in das Stadtteilzentrum ZwoZwo ein.
 
 ## Wo?
-Im Stadtteilzentrum ZwoZwo, Erdgeschoss, [Koblenzer Straße 22](https://www.openstreetmap.org/way/733595264#map=18/49.965630/7.888012)
+Im Stadtteilzentrum ZwoZwo, [Koblenzer Straße 22](https://www.openstreetmap.org/way/733595264#map=18/49.965630/7.888012)
 
 </div>
 
