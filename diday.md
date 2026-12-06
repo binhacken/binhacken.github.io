@@ -5,7 +5,7 @@ hide_title: true
 ---
 
 ## Wann?
-Am 1. November 2026 von 15:00 bis 17:00 Uhr.
+Am 6. Dezember 2026 von 14:00 bis 17:00 Uhr.
 
 ## Wo
 Im Stadtteilzentrum ZwoZwo, Koblenzer Straße 22 in Bingerbrück.
@@ -22,12 +22,12 @@ Den Aufruf zum DiDay findest du [hier](https://media.ccc.de/v/39c3-die-kanguru-r
 
 [https://diday.org/](https://diday.org/)
 
-<div id="next-diday" data-event-date="2026-11-01" markdown="1">
+<div id="next-diday" data-event-date="2026-12-06" markdown="1">
 ## Wann?
 
-### 01.11.2026 15:00 - 17:00 Uhr
+### 06.12.2026 14:00 - 17:00 Uhr
 
-Am 1. November von 15:00 bis 17:00 Uhr lädt /bin/hacken zum fünften Digital Independence Day in das Stadtteilzentrum ZwoZwo ein.
+Am 6. Dezember von 14:00 bis 17:00 Uhr lädt /bin/hacken zum fünften Digital Independence Day in das Stadtteilzentrum ZwoZwo ein.
 
 ## Wo?
 Im Stadtteilzentrum ZwoZwo, Erdgeschoss, [Koblenzer Straße 22](https://www.openstreetmap.org/way/733595264#map=18/49.965630/7.888012)
